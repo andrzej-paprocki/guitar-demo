@@ -241,7 +241,7 @@ function outLatencyMs(){
 }
 
 const voices = {};
-const RING = 0.8; // постоянная затухания, с (меньше — короче звучит, меньше «каши»)
+const RING = 0.5; // постоянная затухания, с (меньше — короче звучит, меньше «каши»)
 
 function playAt(s, f, when){
   const pk = pick(s, f || 0);
@@ -601,7 +601,7 @@ stop
 `
   },
   {
-    name: "Ex.5 - Final countdown - Europe",
+    name: "Ex.5 - The final countdown - Europe",
     text: `
 start-110
 
