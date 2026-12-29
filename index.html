@@ -960,7 +960,7 @@ function persist(){
 function renderSelect(value){
   sel.innerHTML = "";
   const add = (v, txt) => { const o = document.createElement("option"); o.value = v; o.textContent = txt; sel.appendChild(o); };
-  add("__new", "＋ Новая мелодия");
+  add("__new", "＋ New Melody");
   examples.forEach((m, i) => add("e:" + i, m.name));
   melodies.forEach((m, i) => add("m:" + i, m.name));
   sel.value = value;
